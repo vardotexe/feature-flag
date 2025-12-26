@@ -75,7 +75,7 @@ Open a terminal and run:
 source .envrc
 
 # Start the listener
-go run handlers/listner/main.go
+go run handlers/listener/main.go
 ```
 
 You should see:
